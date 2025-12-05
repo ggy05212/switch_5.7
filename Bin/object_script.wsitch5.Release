@@ -1,0 +1,11 @@
+release/main.o
+release/mainwindow.o
+release/switch_5_widget.o
+release/transform_table_widget.o
+release/asctocsv.o
+release/asctoblfconverter.o
+release/moc_mainwindow.o
+release/moc_switch_5_widget.o
+release/moc_transform_table_widget.o
+release/moc_asctocsv.o
+release/moc_asctoblfconverter.o
